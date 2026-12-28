@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support: Fimm</title>
+<meta name="description" content="Fimm is an instant camera for iPhone with five shots a day.">
+<meta name="theme-color" content="#191813">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" href="../assets/icon.png">
+<link rel="stylesheet" href="../style.css?v=5ze780">
+</head>
+<body>
+<header class="bar">
+  <a class="wordmark" href="../">Fimm</a>
+  <nav aria-label="Pages">
+    <a href="../support/" aria-current="page">Support</a>
+    <a href="../privacy/">Privacy</a>
+  </nav>
+</header>
+<main>
+<h1>Support</h1>
+<p class="lead">Something not working, or a question about Fimm? Write to us. A person reads every message.</p>
+<p><a class="mail button" data-user="loginovnikn1" data-host="gmail.com" data-label="Write to us">loginovnikn1 at gmail.com</a></p>
+<p class="quiet">Or send your message to <a class="mail" data-user="loginovnikn1" data-host="gmail.com">loginovnikn1 at gmail.com</a>.</p>
+<h2>Common questions</h2>
+<dl>
+  <dt>How many photos can I take?</dt>
+  <dd>Five a day. The counter starts again at midnight.</dd>
+  <dt>Where are my photos kept?</dt>
+  <dd>On your iPhone, inside Fimm. There is no account to make, and nothing is uploaded to us.</dd>
+  <dt>Can I save a print outside Fimm?</dt>
+  <dd>Yes. Open the print, open its menu and choose Export as PNG. You pick where the image goes.</dd>
+  <dt>How do I delete everything?</dt>
+  <dd>In Fimm, open Settings and choose Erase everything. It removes all that Fimm stored on your iPhone, and it can't be undone.</dd>
+</dl>
+</main>
+<footer>
+  <p>Fimm, an instant camera for iPhone.</p>
+</footer>
+<script>
+  for (const link of document.querySelectorAll("a.mail")) {
+    const address = link.dataset.user + "@" + link.dataset.host;
+    link.href = "mailto:" + address;
+    link.textContent = link.dataset.label || address;
+  }
+</script>
+</body>
+</html>
